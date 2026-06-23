@@ -130,3 +130,44 @@ Runtime Error
 [0m08:15:29.752498 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001427DE04E90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001427DCCDC70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001427DCA58C0>]}
 [0m08:15:29.752690 [debug] [MainThread]: Flushing usage events
 [0m08:15:30.362742 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:58:07.603839 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A19A40B0E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A19B207D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A19B42FC50>]}
+
+
+============================== 14:58:07.606865 | d6a8fb01-136f-415e-a516-6c97f5fe8fb1 ==============================
+[0m14:58:07.606865 [info ] [MainThread]: Running with dbt=1.9.4
+[0m14:58:07.607270 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'fail_fast': 'False', 'log_path': 'logs', 'debug': 'False', 'profiles_dir': 'C:\\Users\\roald\\.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'invocation_command': 'dbt seed', 'static_parser': 'True', 'introspect': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m14:58:07.607543 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\roald\EtherumProject\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m14:58:07.608063 [debug] [MainThread]: Command `dbt seed` failed at 14:58:07.607985 after 0.09 seconds
+[0m14:58:07.608268 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A19B441940>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A19B283BF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A19B2D9E10>]}
+[0m14:58:07.608480 [debug] [MainThread]: Flushing usage events
+[0m14:58:08.257445 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:21:26.056559 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD098C2120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD06172D50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD0BADFC50>]}
+
+
+============================== 19:21:26.059349 | da5d9834-7252-4b95-a7fd-34b54fff80b5 ==============================
+[0m19:21:26.059349 [info ] [MainThread]: Running with dbt=1.11.11
+[0m19:21:26.059783 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\roald\\.dbt', 'invocation_command': 'dbt run -m stg_contracts', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m19:21:26.060017 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+Usage of `--models`, `--model`, and `-m` is deprecated in favor of `--select` or
+`-s`.
+[0m19:21:26.060249 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': 'da5d9834-7252-4b95-a7fd-34b54fff80b5', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD0BB1C510>]}
+[0m19:21:26.060550 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\roald\EtherumProject\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m19:21:26.060932 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- ModelParamUsageDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m19:21:26.061458 [debug] [MainThread]: Command `dbt run` failed at 19:21:26.061383 after 0.09 seconds
+[0m19:21:26.061660 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD0BB78050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD0BB78160>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD0A996750>]}
+[0m19:21:26.061842 [debug] [MainThread]: Flushing usage events
+[0m19:21:26.764828 [debug] [MainThread]: An error was encountered while trying to flush usage events

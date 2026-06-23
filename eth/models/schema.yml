@@ -1,0 +1,29 @@
+version: 2
+
+models:
+  - name: stg_transactions
+    description: ETL for Ethereum data
+    columns:
+      - name: block_number
+        description: This is a very long multiline description
+        data_tests:
+          - not_null
+          - unique
+  - name: stablecoin_activity_per_day
+    config:
+      contract:
+        enforced: true
+        alias_types: false
+
+    columns:
+      - name: date
+        data_type: date
+        description: ""
+
+      - name: total_usd_value
+        data_type: decimal(38, 18)
+        description: ""
+
+      - name: token_address
+        data_type: string
+        description: ""

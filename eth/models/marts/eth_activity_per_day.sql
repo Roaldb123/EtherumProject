@@ -3,7 +3,7 @@ select
     date,
     transaction_category,
     count(*) as tx_count,
-    sum(value) / 1e18 as tx_value
+    {{ etherum_conversion('value')}} as sum_eth_value
 
 from {{ ref('transactions_enriched') }}
 

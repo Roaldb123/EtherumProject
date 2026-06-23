@@ -2,8 +2,24 @@ version: 2
 
 sources:
   - name: eth
-    database: eth  
-    schema: eth_schema
+
+    database: >
+      {%- if target.name == 'snowflake' -%}
+      eth
+      {%- elif target.name == 'gcp' -%}
+      southern-frame-260615
+      {%- else -%}
+      eth
+      {%- endif -%}
+
+    schema: >
+      {%- if target.name == 'snowflake' -%}
+      eth_schema
+      {%- elif target.name == 'gcp' -%}
+      eth
+      {%- else -%}
+      eth_schema
+      {%- endif -%}
 
     tables:
       - name: contracts

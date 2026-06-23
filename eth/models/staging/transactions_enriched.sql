@@ -12,17 +12,17 @@ select
     case
         when t.receipt_contract_address != '' then 'contract_creation'
         when tt.transaction_hash is not null then 'token_transfer'
-        when t.input = '0x' and t.value > 0 then 'plain_eth_transfer'
+        when t.input = b'' and t.value > 0 then 'plain_eth_transfer'
         else 'other'
     end as transaction_category
 
-from {{ source('eth', 'transactions') }} as t
+from {{ ref('stg_transactions') }} as t
 
 left join (
     select
         transaction_hash,
         count(*) as token_transfer_count
-    from {{ source('eth', 'token_transfers') }}
+    from {{ ref('stg_token_transfers') }}
     group by transaction_hash
 
 ) as tt
